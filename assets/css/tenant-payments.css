@@ -1,0 +1,6 @@
+.reservation-estimate-note{display:block;margin-top:4px;color:#858d82;font-size:8px;font-weight:500;line-height:1.4}
+.tenant-checkout-link,.tenant-payment-received{grid-column:2;justify-self:start;display:inline-flex;align-items:center;gap:6px;width:max-content;border-radius:6px;padding:7px 10px;font-size:8px;font-weight:700}
+.tenant-checkout-link{background:#315b48;color:#fff;text-decoration:none;transition:transform .2s,background .2s}
+.tenant-checkout-link:hover{background:#254638;color:#fff;transform:translateY(-1px)}
+.tenant-payment-received{background:#edf5ed;color:#527858}
+@media(max-width:560px){.tenant-checkout-link,.tenant-payment-received{grid-column:1/-1}}

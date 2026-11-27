@@ -1,0 +1,1 @@
+.account-feedback{display:flex;gap:9px;align-items:flex-start;padding:10px 12px;border-radius:6px;margin-bottom:14px;font-size:9px;line-height:1.5}.account-feedback i{font-size:13px;flex:none}.account-feedback.success{background:#eef6ee;color:#426e48;border:1px solid #dfebdf}.account-feedback.error{background:#fbf0ed;color:#a6534d;border:1px solid #f1ded9}

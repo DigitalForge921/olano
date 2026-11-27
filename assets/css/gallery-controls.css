@@ -1,0 +1,7 @@
+.image-count{align-items:center;z-index:4}
+.image-count button{width:6px;height:6px;padding:0;border:0;border-radius:50%;background:#ffffff91;cursor:pointer;transition:width .18s,background .18s}
+.image-count button.active{width:15px;border-radius:5px;background:#fff}
+.image-count button:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.property-image-wrap .image-next{z-index:4}
+
+@media (hover:none){.property-image-wrap .image-next{opacity:1;transform:translateY(-50%)}}

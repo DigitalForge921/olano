@@ -1,0 +1,30 @@
+/* Shared Olano surfaces: warm paper, ink, forest and clay. */
+:root{--ink:#202820;--muted:#71796f;--green:#315b48;--green-dark:#244536;--sand:#f3f0e8;--line:#e4e3da;--canvas:#f3f0e8;--paper:#faf8f2;--clay:#b87652}
+body{color:var(--ink)}
+body.about-page,body.contact-page,body.account-page,body.dashboard-page,body.tenant-page,body.plans-page,body.legal-page,body.detail-page,body.contact-inbox-page,body.edit-listing-page,body.listing-form-page,body.reservation-page,body.checkout-page,body.professional-reservations-page,body.admin-page{background:var(--canvas)}
+.site-nav{background:rgba(250,248,242,.97);border-bottom:1px solid #e1dfd5}
+.brand-mark{background:var(--green);border-radius:8px}
+.about-hero,.contact-hero,.account-form-side,.plans-main,.legal-main,.checkout-main,.reservation-main,.tenant-main,.detail-main,.edit-listing-main,.listing-form-main,.professional-reservations-main,.admin-main,.contact-inbox-main{background:var(--canvas)}
+.about-image-caption,.contact-form-card,.account-tabs,.account-tabs .active,.social-login,.plans-notice,.current-plan,.subscription-current-card,.plan-card,.subscription-history,.checkout-card,.reservation-steps,.tenant-panel,.tenant-card,.detail-card,.detail-panel,.edit-listing-card,.listing-form-card,.professional-reservations-card,.admin-finance,.admin-subscriptions,.admin-listings,.admin-metrics article,.contact-inbox-card{background:var(--paper)}
+.contact-form-card,.plan-card,.checkout-card,.edit-listing-card,.listing-form-card,.admin-finance,.admin-subscriptions,.admin-listings,.professional-reservations-card{border-color:#dddcd1;box-shadow:0 12px 32px rgba(38,49,39,.055)}
+.account-form-side{background:#f7f4eb}.account-tabs{background:#e9e7dd}.account-tabs .active{background:#faf8f2}
+.dashboard-page .dash-sidebar,.dashboard-page .dash-topbar,.dashboard-page .metric-card,.dashboard-page .dash-panel{background:var(--paper);border-color:#e2dfd4}
+.dashboard-page .dash-nav-link.active{background:#e2e9df;color:#315b48}
+.dashboard-page .dash-content{color:var(--ink)}
+.plans-page .plans-heading h1 em,.about-page h1 em,.contact-page h1 em{color:#936a4b}
+button, a, input, select, textarea{accent-color:var(--green)}
+:focus-visible{outline:2px solid var(--clay);outline-offset:3px}
+@media(max-width:767.98px){.site-nav{background:rgba(250,248,242,.99)}}
+/* Icon polish for welcome and review ratings. */
+.welcome-mark{display:inline-flex;align-items:center;justify-content:center;margin-left:3px;color:var(--clay,#b87652);font-size:.72em;vertical-align:.08em}
+.review-stars{display:inline-flex;align-items:center;gap:2px;white-space:nowrap}
+.review-stars .bi{font-size:.9em}
+/* Shared photo ambience across interior pages, kept behind the content and cards. */
+body[class]{isolation:isolate}
+body[class]::before{content:"";position:fixed;z-index:-1;inset:-12px;background-position:center;background-repeat:no-repeat;background-size:cover;filter:blur(7px);pointer-events:none}
+body.about-page::before,body.contact-page::before,body.plans-page::before,body.legal-page::before,body.checkout-page::before,body.reservation-page::before,body.detail-page::before{background-image:linear-gradient(rgba(243,240,232,.79),rgba(243,240,232,.86)),url('../../uploads/logements/1b099a681d28d9bfca9925691edfca1f090df95b.jpg')}
+body.dashboard-page::before,body.tenant-page::before,body.admin-page::before,body.professional-reservations-page::before,body.contact-inbox-page::before{background-image:linear-gradient(rgba(243,240,232,.82),rgba(243,240,232,.87)),url('../../uploads/logements/42f3d8d845081f67ca77773a111be10001fc2270.jpg')}
+body.edit-listing-page::before,body.listing-form-page::before{background-image:linear-gradient(rgba(243,240,232,.8),rgba(243,240,232,.87)),url('../../uploads/logements/36f409cde48b5ae99a8b9635b3c9067de219df2d.jpg')}
+.about-hero,.contact-hero{background:transparent!important}
+.account-form-side,.plans-main,.legal-main,.checkout-main,.reservation-main,.tenant-main,.detail-main,.edit-listing-main,.publish-main,.reservations-main,.admin-main,.inbox-main{background:transparent!important}
+.dashboard-page .dash-content{background:transparent}

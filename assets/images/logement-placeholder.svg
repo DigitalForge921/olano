@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-label="Logement">
+  <defs><linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#e8eee7"/><stop offset="1" stop-color="#d3dfd1"/></linearGradient></defs>
+  <rect width="1200" height="760" fill="url(#bg)"/><circle cx="950" cy="160" r="100" fill="#f7f5ed" opacity=".8"/>
+  <path d="M0 580 Q240 480 470 575T950 555T1200 560V760H0Z" fill="#c5d3c4"/>
+  <g fill="#f8f8f4" stroke="#849985" stroke-linejoin="round" stroke-width="12"><path d="M330 410 600 200l270 210v215H330Z"/><path d="M285 425 600 180l315 245" fill="none" stroke-linecap="round"/><path d="M540 625V470a60 60 0 0 1 120 0v155" fill="#dce6da"/><rect x="390" y="445" width="100" height="90" rx="8" fill="#dce6da"/><rect x="710" y="445" width="100" height="90" rx="8" fill="#dce6da"/></g>
+  <text x="600" y="700" text-anchor="middle" fill="#607461" font-family="Arial, sans-serif" font-size="27" letter-spacing="3">OLANO · LOGEMENT</text>
+</svg>

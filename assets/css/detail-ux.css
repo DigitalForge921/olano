@@ -1,0 +1,31 @@
+.photo-gallery.single-photo{grid-template-columns:1fr;grid-template-rows:1fr}
+.photo-gallery.single-photo .gallery-main{grid-column:1/-1;grid-row:1/-1}
+.report-link a{border:0;background:none;color:#737a70;text-decoration:underline;text-underline-offset:3px;font:inherit}
+.report-link a:hover{color:#425f49}
+.map-placeholder small{font-size:9px}
+
+/* Booking panel: clear date selection, readable controls and a distinct estimate. */
+.booking-card{background:var(--paper,#faf8f2);border:1px solid #dedbce;border-radius:16px;padding:24px;box-shadow:0 16px 42px rgba(34,49,38,.08)}
+.booking-price{gap:6px}
+.booking-price strong{font-size:25px;letter-spacing:-.7px;color:#26372d}
+.booking-price small{font-size:13px}
+.booking-caption{font-size:11px;line-height:1.5;color:#758076;margin:5px 0 18px}
+.booking-fields{grid-template-columns:1fr 1fr;gap:0;border:1px solid #dedbce;border-radius:10px;overflow:hidden;background:#f1eee5}
+.booking-fields label,.booking-fields label:first-child,.booking-fields label:nth-child(2){min-width:0;min-height:76px;padding:12px;border:0;border-bottom:1px solid #dedbce}
+.booking-fields label:first-child{border-right:1px solid #dedbce}
+.booking-fields label span{font-size:9px;letter-spacing:.8px;color:#68776b}
+.booking-fields input,.booking-fields select{min-width:0;min-height:22px;font-size:13px;color:#27362d;background:transparent}
+.booking-fields .guest-field{grid-column:1/-1;min-height:68px;border-bottom:0}
+.booking-message-field{gap:8px;margin-top:14px}
+.booking-message-field>span{font-size:9px;letter-spacing:.75px}
+.booking-message-field textarea{min-height:82px;font-size:12px;background:#f7f4ec;border-color:#dedbce}
+.booking-button{min-height:48px;justify-content:center;gap:10px;margin-top:16px;border-radius:9px;font-size:13px;box-shadow:0 7px 16px rgba(45,84,59,.17)}
+.booking-button:disabled{box-shadow:none}
+.booking-safe{font-size:10px;line-height:1.55;margin:11px 2px 16px}
+.booking-total{align-items:center;padding:14px 13px;border:1px solid #e3e0d5;border-radius:10px;background:#eeece2;color:#566157;font-size:11px}
+.booking-total strong{font-size:13px;color:#294a36}
+.availability-feedback:not(:empty){font-size:10px;padding:10px 12px}
+.booking-sidebar{position:sticky;top:105px;align-self:start}.booking-sidebar .booking-card{position:static}.booking-sidebar .report-link{margin:12px 0 0;min-height:28px}
+@media(max-width:767.98px){.booking-card{padding:20px}.booking-fields{grid-template-columns:1fr 1fr}.booking-fields label,.booking-fields label:first-child,.booking-fields label:nth-child(2){min-height:72px;padding:11px}.booking-fields .guest-field{grid-column:1/-1;border-bottom:0}}
+@media(max-width:767.98px){.booking-sidebar{position:static}}
+@media(max-width:420px){.booking-fields{grid-template-columns:1fr}.booking-fields label:first-child{border-right:0}.booking-fields .guest-field{grid-column:auto}.booking-price strong{font-size:23px}}
